@@ -1,4 +1,4 @@
-# Lab 3: Mock Agile Sprint — E-Commerce Website
+# Lab 2: Mock Agile Sprint — E-Commerce Website
 **Student:** Eyerusalem Ashagre  
 **Trello Board:** `E-Commerce Agile Sprint`
 
